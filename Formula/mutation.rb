@@ -5,24 +5,24 @@
 class Mutation < Formula
   desc "Verify a mutation and query the System State of a repository"
   homepage "https://github.com/mutationhq/cli"
-  version "0.0.3"
+  version "0.0.5"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.3/mutation-0.0.3-macos-arm64.tar.gz"
-      sha256 "0db575017d90e46105264c8e9801083bfecc9768176a75559f20586d4b9849e4"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.5/mutation-0.0.5-macos-arm64.tar.gz"
+      sha256 "34353f347c839e449d17c2772c72cce35d530fcee1b526811ed974a837102a11"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.3/mutation-0.0.3-linux-x64.tar.gz"
-      sha256 "e1733df2dc12e19be7ebc8930a08f304341831c85c31d5ee84087864f62d99ab"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.5/mutation-0.0.5-linux-x64.tar.gz"
+      sha256 "bb6d388bed7915756381798562c87c401c19da24174800830c9b63952feb834a"
     end
     on_arm do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.3/mutation-0.0.3-linux-arm64.tar.gz"
-      sha256 "670476a1120d17502168a006f6c8cf7308037ba275871c27835d9b6155f5cd30"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.5/mutation-0.0.5-linux-arm64.tar.gz"
+      sha256 "3b1245cefc6f4ff67bc4afe34c288a46e34209bcc24729e425caa78bb0a820f0"
     end
   end
 
