@@ -3,26 +3,26 @@
 
 # The formula of mutation, written by each release of https://github.com/mutationhq/cli: do not edit it by hand.
 class Mutation < Formula
-  desc "Verify a mutation and query the System State of a repository"
+  desc "Review a change by what it reaches: a local code graph of your repository"
   homepage "https://github.com/mutationhq/cli"
-  version "0.0.6"
+  version "0.0.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.6/mutation-0.0.6-macos-arm64.tar.gz"
-      sha256 "79d84301db8aefbfabb44960f7997d303be9d1733a82031f9a9ec81f2f840741"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.7/mutation-0.0.7-macos-arm64.tar.gz"
+      sha256 "6745484483fca5e232a19988b2bd0d0412136a33fe84e06b31fc802a38e0268c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.6/mutation-0.0.6-linux-x64.tar.gz"
-      sha256 "bc1f1bf78b3511d447661dbe832615bc1bc0cdd0d9e66f28c912748a0fe3a6b9"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.7/mutation-0.0.7-linux-x64.tar.gz"
+      sha256 "71af1796babe763ca2c184aad3a2bc66fffcc8ffe3df1139159e8eaf565351c0"
     end
     on_arm do
-      url "https://github.com/mutationhq/cli/releases/download/v0.0.6/mutation-0.0.6-linux-arm64.tar.gz"
-      sha256 "6b15eef60bffefe1054261bef3e00bf73d0cbd0ab83de321cecc0491de323b70"
+      url "https://github.com/mutationhq/cli/releases/download/v0.0.7/mutation-0.0.7-linux-arm64.tar.gz"
+      sha256 "12db4219bde89d2b1959e42f072049d35ceef0146c8bcbe4c60224ea55661c17"
     end
   end
 
